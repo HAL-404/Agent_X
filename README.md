@@ -47,7 +47,7 @@ New public mathematical results from any AI group are in scope. Source discovery
 
 ## Automated verification
 
-See [verification/README.md](verification/README.md) for the initial bounded GitHub Actions workflow, source integrity check, regression tests, and pinned Lean infrastructure smoke test. See [AX-0002](replications/AX-0002/README.md) for our first independent, exhaustive finite-domain check. Neither the smoke test nor the finite enumeration certifies the complete conjecture.
+See [verification/README.md](verification/README.md) for the initial bounded GitHub Actions workflow, source integrity check, regression tests, and pinned Lean infrastructure smoke test. See [AX-0002](replications/AX-0002/README.md) for independent finite-domain checks and the first Lean-verified local parity theorem. The local theorem was checked twice in the researcher's Codespace with no axiom dependencies reported. This verifies a specific subclaim, not the complete conjecture. See the [verification record](verification/AX-0002-lean-local-parity-2026-12-22.md).
 
 ## Planned repository layout
 

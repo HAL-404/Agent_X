@@ -5,7 +5,7 @@ Agent_X runs bounded GitHub Actions checks on the main branch, pull requests, an
 - Source integrity: compare all archived PDF files with the SHA-256 manifest.
 - AX-0002: execute the exhaustive local parity check for the Cycle Double Cover source.
 - Python regressions: validate the checker and demonstrate detection of corrupted and unlisted source files.
-- Lean smoke test: install the pinned Lean 4.34.1 toolchain, check a small original theorem, and print its axioms. This checks infrastructure only.
+- Lean smoke test: install the pinned Lean 4.34.1 toolchain, check a small original theorem, and print its axioms. This checks infrastructure; the separate LocalParity.lean checks the specific finite mathematical subclaim.
 
 The Python steps also run locally from the repository root:
 
@@ -22,3 +22,7 @@ The second AX-0002 check runs the full finite flow spaces of four fixed graphs a
     python3 replications/AX-0002/global_solver.py
 
 The check is also included in the bounded research-checks CI job.
+
+### Codespace verification and CI incident
+
+On December 22, 2026, the researcher successfully executed the local parity theorem twice. See [AX-0002 verification record](AX-0002-lean-local-parity-2026-12-22.md). Both jobs of [workflow run 51121814817](https://github.com/HAL-404/Agent_X/actions/runs/51121814817) failed before tests at checkout: Git could not find the event commit as a remote ref. The checkout is adjusted to fetch the named event ref with history and then require exact equality between HEAD and GITHUB_SHA before any tests. If the ref has moved or the commit does not match, the job must fail rather than misattribute evidence. This is a proposed infrastructure fix pending a fresh CI run. Manual dispatch from the Codespace returned HTTP 403; no credential permissions were expanded.

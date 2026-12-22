@@ -58,3 +58,7 @@ All certificates passed the closed-simple-cycle and double-edge-coverage checks;
 The [recorded fixture results](fixture_results.json) contain example flow and cycle certificates (edge IDs are the zero-based positions defined in the script). The [independent argument audit](argument_audit.md) reconstructs the general proof, documents a direct cubic reduction, and identifies the externally cited eight-flow theorem as a dependency. Formal proof verification and independent expert review remain pending.
 
 Updated local regression results: 9/9 passed. The exhaustive fixture run took approximately 26 seconds on the Agent_X development environment; this is not a target runtime guarantee.
+
+## First formal proof milestone — December 22, 2026
+
+The precise finite local parity subclaim in [LocalParity.lean](../../lean/LocalParity.lean) was machine-checked in the researcher's Codespace twice with Lean 4.34.1. Both executions reported that AgentX.CycleDoubleCover.localParity depends on no axioms. See the [verification record](../../verification/AX-0002-lean-local-parity-2026-12-22.md) for commit, commands and timing. The status of this subclaim is **formally verified**; the overall manuscript remains partially replicated. This is not a machine-checked proof of the general compatibility construction or the full conjecture.

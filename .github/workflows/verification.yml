@@ -21,6 +21,17 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+          ref: ${{ github.ref }}
+          fetch-depth: 0
+      - name: Confirm checked-out revision
+        shell: bash
+        run: |
+          actual="$(git rev-parse HEAD)"
+          printf 'Checked-out revision: %s\nEvent revision: %s\n' "$actual" "$GITHUB_SHA"
+          if [ "$actual" != "$GITHUB_SHA" ]; then
+            echo "Checkout revision differs from event SHA; no verification claim will be made."
+            exit 1
+          fi
       - name: Record environment
         run: |
           git rev-parse HEAD
@@ -42,6 +53,17 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+          ref: ${{ github.ref }}
+          fetch-depth: 0
+      - name: Confirm checked-out revision
+        shell: bash
+        run: |
+          actual="$(git rev-parse HEAD)"
+          printf 'Checked-out revision: %s\nEvent revision: %s\n' "$actual" "$GITHUB_SHA"
+          if [ "$actual" != "$GITHUB_SHA" ]; then
+            echo "Checkout revision differs from event SHA; no verification claim will be made."
+            exit 1
+          fi
       - name: Install exact Lean toolchain
         shell: bash
         run: |
