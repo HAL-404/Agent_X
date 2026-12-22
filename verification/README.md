@@ -31,4 +31,6 @@ Additional Codespace checkpoint: [graph incidence verification](AX-0002-lean-gra
 
 Additional Codespace checkpoint: [vertex coverage verification](AX-0002-lean-vertex-coverage-2026-12-22.md) (seven declarations accepted; no sorryAx reported).
 
-Additional Codespace checkpoint: [binary span first attempt](AX-0002-lean-binary-span-attempt-2026-12-22.md) — four declarations accepted, one failed; corrected criterion pending.
+Additional Codespace checkpoint: [binary span first attempt](AX-0002-lean-binary-span-attempt-2026-12-22.md) — four declarations accepted, one failed; corrected criterion subsequently passed.
+
+Additional Codespace checkpoint: [binary span verification](AX-0002-lean-binary-span-2026-12-22.md) — five declarations accepted; no sorryAx reported.

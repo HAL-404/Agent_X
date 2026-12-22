@@ -86,4 +86,5 @@ jobs:
           export LEAN_PATH="$RUNNER_TEMP/agentx-lean"
           lean -o "$RUNNER_TEMP/agentx-lean/GraphIncidence.olean" GraphIncidence.lean
           lean VertexCoverage.lean
-          lean BinarySpan.lean
+          lean -o "$RUNNER_TEMP/agentx-lean/BinarySpan.olean" BinarySpan.lean
+          lean BinarySystem.lean

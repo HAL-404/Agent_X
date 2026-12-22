@@ -47,10 +47,19 @@ The researcher compiled all five declarations in 0.747 seconds on December 22, 2
     lean -o "$builddir/GraphIncidence.olean" GraphIncidence.lean
     lean VertexCoverage.lean
 
-## Binary span separation (candidate)
+## Binary span separation (verified)
 
-`BinarySpan.lean` defines Boolean-valued vectors, pointwise XOR, additive functionals and finite generated span. It establishes a general separation theorem by induction on the generating family: given a target outside the old span and outside the enlarged span, separators for d and d+g can kill the new generator g, either individually or by addition. This establishes the annihilator criterion for the encoded span if accepted by Lean. It has no bound on the number of generators or coordinate type. The graph compatibility matrix and its annihilators still must be connected to this abstract result.
+`BinarySpan.lean` defines Boolean-valued vectors, pointwise XOR, additive functionals and finite generated span. It establishes a general separation theorem by induction on the generating family: given a target outside the old span and outside the enlarged span, separators for d and d+g can kill the new generator g, either individually or by addition. This establishes the annihilator criterion for the encoded span. It has no bound on the number of generators or coordinate type. The graph compatibility matrix and its annihilators still must be connected to this abstract result.
 
     lean BinarySpan.lean
 
-First compiler attempt: four of five declarations accepted (including the general separation theorem); the criterion failed at an unavailable tactic and reported sorryAx. The corrected criterion uses an explicit case split and awaits rechecking. See the [attempt record](../verification/AX-0002-lean-binary-span-attempt-2026-12-22.md).
+First compiler attempt: four of five declarations accepted (including the general separation theorem); the criterion failed at an unavailable tactic and reported sorryAx. The corrected criterion uses an explicit case split and all five declarations subsequently passed in 0.817 seconds; see the [successful record](../verification/AX-0002-lean-binary-span-2026-12-22.md). See the [attempt record](../verification/AX-0002-lean-binary-span-attempt-2026-12-22.md).
+
+## Explicit binary-system witnesses (candidate)
+
+`BinarySystem.lean` defines a pointwise XOR sum of selected columns with one Boolean coefficient per column. It proposes an equivalence between recursive span membership and the existence of an exact-length coefficient list, followed by the corresponding annihilator criterion for all coordinate equations. It is a candidate awaiting compiler verification; graph-specific matrix construction and annihilator identification remain separate.
+
+    builddir="$(mktemp -d)"
+    export LEAN_PATH="$builddir"
+    lean -o "$builddir/BinarySpan.olean" BinarySpan.lean
+    lean BinarySystem.lean

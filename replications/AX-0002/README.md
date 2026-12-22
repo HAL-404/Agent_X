@@ -73,4 +73,8 @@ All five declarations in [GraphIncidence.lean](../../lean/GraphIncidence.lean) p
 
 ## Vertex coverage — December 22, 2026
 
-All seven declarations passed Lean 4.34.1 in 0.772 seconds; see [record](../../verification/AX-0002-lean-vertex-coverage-2026-12-22.md). The cumulative count is 19 mathematical theorem declarations (excluding the smoke test). A new [binary span separation candidate](../../lean/BinarySpan.lean) formalizes an abstract annihilator criterion for finite generator lists, with no fixed dimension. Four of five declarations were accepted, including binarySpanSeparation; the criterion failed at an unknown tactic. The corrected criterion awaits rechecking, and the graph compatibility matrix connection remains pending. See the [attempt record](../../verification/AX-0002-lean-binary-span-attempt-2026-12-22.md).
+All seven declarations passed Lean 4.34.1 in 0.772 seconds; see [record](../../verification/AX-0002-lean-vertex-coverage-2026-12-22.md). The cumulative count is 19 mathematical theorem declarations (excluding the smoke test). A new [binary span separation candidate](../../lean/BinarySpan.lean) formalizes an abstract annihilator criterion for finite generator lists, with no fixed dimension. Four of five declarations were accepted, including binarySpanSeparation; the criterion failed at an unknown tactic. The corrected criterion subsequently passed; the graph compatibility matrix connection remains pending. See the [attempt record](../../verification/AX-0002-lean-binary-span-attempt-2026-12-22.md).
+
+## Binary span — December 22, 2026
+
+All five declarations passed in 0.817 seconds; see the [successful record](../../verification/AX-0002-lean-binary-span-2026-12-22.md). The 24 verified mathematical declarations include the abstract annihilator criterion. The new [explicit coefficient witness candidate](../../lean/BinarySystem.lean) aims to turn span membership into a finite binary linear-system solution. It awaits compilation.
