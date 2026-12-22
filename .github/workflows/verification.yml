@@ -81,4 +81,6 @@ jobs:
           lake --version
           lean Smoke.lean
           lean LocalParity.lean
-          lean GlobalParity.lean
+          mkdir -p "$RUNNER_TEMP/agentx-lean"
+          lean -o "$RUNNER_TEMP/agentx-lean/GlobalParity.olean" GlobalParity.lean
+          LEAN_PATH="$RUNNER_TEMP/agentx-lean" lean GraphIncidence.lean

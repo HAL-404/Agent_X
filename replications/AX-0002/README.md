@@ -62,3 +62,7 @@ Updated local regression results: 9/9 passed. The exhaustive fixture run took ap
 ## First formal proof milestone — December 22, 2026
 
 The precise finite local parity subclaim in [LocalParity.lean](../../lean/LocalParity.lean) was machine-checked in the researcher's Codespace twice with Lean 4.34.1. Both executions reported that AgentX.CycleDoubleCover.localParity depends on no axioms. See the [verification record](../../verification/AX-0002-lean-local-parity-2026-12-22.md) for commit, commands and timing. The status of this subclaim is **formally verified**; the overall manuscript remains partially replicated. This is not a machine-checked proof of the general compatibility construction or the full conjecture.
+
+## Global parity formal verification — December 22, 2026
+
+The researcher compiled all six declarations in [GlobalParity.lean](../../lean/GlobalParity.lean) in 0.750 seconds, with only standard axioms propext and Quot.sound reported (no sorryAx). The unbounded finite-list cancellation theorem has explicit local-contribution and incidence-permutation hypotheses. See the [verification record](../../verification/AX-0002-lean-global-parity-2026-12-22.md). Graph-specific incidence grouping is now a separate [candidate](../../lean/GraphIncidence.lean); the full manuscript remains partially replicated.

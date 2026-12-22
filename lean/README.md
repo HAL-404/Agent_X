@@ -23,4 +23,16 @@ The Python check already passed independently; this is a separate proof-checking
     cd lean
     time lean GlobalParity.lean
 
-The file is an untested Lean candidate until the compiler accepts it and the axiom reports are inspected. No claim of formal verification is made before that execution.
+The researcher successfully compiled all six theorems under Lean 4.34.1 on December 22, 2026. See the [global parity verification record](../verification/AX-0002-lean-global-parity-2026-12-22.md).
+
+## Graph incidence bookkeeping (candidate)
+
+`GraphIncidence.lean` constructs the two endpoint occurrences for an arbitrary finite edge list, groups incidences by natural-number vertex keys, and retains any remaining entries as a separate group. It proposes a permutation proof showing that the regrouping preserves multiplicities and that dropping vertex tags yields every edge indicator twice. It imports the proven abstract global parity lemma. The remainder group is intentional; a separate proof must show that an exhaustive vertex enumeration leaves it empty and that the local theorem applies to every actual vertex group. This is not a proof of global linear-system solvability.
+
+From the Lean directory:
+
+    builddir="$(mktemp -d)"
+    lean -o "$builddir/GlobalParity.olean" GlobalParity.lean
+    LEAN_PATH="$builddir" lean GraphIncidence.lean
+
+This file is awaiting compiler verification.
