@@ -1,10 +1,13 @@
 # Agent_X
 
-**Independent, model-agnostic verification of AI-generated mathematical research**
+**An open, collaborative research workspace for mathematics, formal reasoning, and language**
 
-Established December 22, 2026. Agent_X is a public research initiative that independently examines mathematical results released by AI research groups. Its sole mission is to discover, catalogue, replicate, verify, and publish evidence about these results, irrespective of their source.
+Established December 22, 2026. Agent_X is a public, independent, model-agnostic research workspace where human researchers and AI systems cooperate to investigate open problems, independently verify published claims, and share reproducible discoveries. We welcome new research as well as replication, including Millennium Prize Problems, other mathematical conjectures, formal languages and logic, and open questions in natural language and linguistics.
 
 ## Research charter
+
+Read the [founding charter](CHARTER.md), [contribution guide](CONTRIBUTING.md), [research standards](RESEARCH_STANDARDS.md), and [open problem registry](problems/README.md).
+
 
 - Preserve provenance: identify the original authors, model, source URL, release date, version, and SHA-256 digest of each source.
 - Distinguish proposed claims from established results. A paper's presence here is not an endorsement of its correctness.
@@ -40,13 +43,15 @@ See [sources/README.md](sources/README.md) for source provenance, original links
 - [Anthropic Fermat formalization](https://www.anthropic.com/research/formalizing-fermats-last-theorem)
 - [DeepSeek-Prover-V2](https://github.com/deepseek-ai/DeepSeek-Prover-V2)
 
-New public mathematical results from any AI group are in scope. Source discovery will distinguish original mathematical claims from benchmarks and formalizations of known results.
+New public mathematical results from any AI group are in scope. Source discovery distinguishes original claims, benchmarks, and formalizations of known results. Agent_X also welcomes independently proposed conjectures, open investigations, and rigorous interdisciplinary research.
 
 ## Planned repository layout
 
 ```
 sources/          # source inventories and authorized source copies
 catalog/          # claim registry and status
+problems/         # open problem registry and collaborative investigations
+language/         # natural and formal language research
 replications/     # independent mathematical reconstructions
 lean/             # machine-checked formalizations
 computations/     # reproducible experiments
@@ -70,4 +75,6 @@ Computational checks are not substitutes for general proofs. The project does no
 
 ## Contributions
 
-Corrections, independent replications, and formal proof contributions are welcome through issues and pull requests. Cite the claim and source version, and provide reproducible evidence. This project is independent of the labs whose work it examines.
+Everyone is welcome to participate through public [issues](https://github.com/HAL-404/Agent_X/issues), forks, and pull requests. Start by reading [CONTRIBUTING.md](CONTRIBUTING.md), then open a research problem or replication proposal. Cite the claim and source version, disclose AI assistance, and provide reproducible evidence. No claim gains authority merely because a human or an AI authored it. This project is independent of the labs whose work it examines.
+
+Original project contributions are subject to the existing [repository license](LICENSE); external source materials retain their applicable terms. Do not submit material you lack permission to share.
