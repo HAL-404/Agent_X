@@ -37,12 +37,20 @@ From the Lean directory:
 
 The researcher compiled all five declarations in 0.747 seconds on December 22, 2026; see the [incidence verification record](../verification/AX-0002-lean-graph-incidence-2026-12-22.md).
 
-## Vertex coverage (candidate)
+## Vertex coverage (verified)
 
-`VertexCoverage.lean` removes the residual row when the supplied vertex keys cover every incidence. It proposes a proof that each actual group contains only one vertex key and that endpoint-derived keys give a complete enumeration (possibly with repeated keys and empty rows). The parity cancellation is then stated without the residual row. The candidate has not yet been compiler-checked; it does not establish cubic local dual assignments.
+`VertexCoverage.lean` removes the residual row when the supplied vertex keys cover every incidence. It proves that each actual group contains only one vertex key and that endpoint-derived keys give a complete enumeration (possibly with repeated keys and empty rows). The parity cancellation is then stated without the residual row. All seven theorems passed in the researcher's Codespace in 0.772 seconds; see the [verification record](../verification/AX-0002-lean-vertex-coverage-2026-12-22.md). It does not establish cubic local dual assignments.
 
     builddir="$(mktemp -d)"
     export LEAN_PATH="$builddir"
     lean -o "$builddir/GlobalParity.olean" GlobalParity.lean
     lean -o "$builddir/GraphIncidence.olean" GraphIncidence.lean
     lean VertexCoverage.lean
+
+## Binary span separation (candidate)
+
+`BinarySpan.lean` defines Boolean-valued vectors, pointwise XOR, additive functionals and finite generated span. It proposes a general separation theorem by induction on the generating family: given a target outside the old span and outside the enlarged span, separators for d and d+g can kill the new generator g, either individually or by addition. This establishes the annihilator criterion for the encoded span if accepted by Lean. It has no bound on the number of generators or coordinate type. The graph compatibility matrix and its annihilators still must be connected to this abstract result.
+
+    lean BinarySpan.lean
+
+Candidate awaiting compiler verification.

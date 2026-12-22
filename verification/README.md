@@ -28,3 +28,5 @@ The check is also included in the bounded research-checks CI job.
 On December 22, 2026, the researcher successfully executed the local parity theorem twice. See [AX-0002 verification record](AX-0002-lean-local-parity-2026-12-22.md). Both jobs of [workflow run 51121814817](https://github.com/HAL-404/Agent_X/actions/runs/51121814817) failed before tests at checkout: Git could not find the event commit as a remote ref. The checkout is adjusted to fetch the named event ref with history and then require exact equality between HEAD and GITHUB_SHA before any tests. If the ref has moved or the commit does not match, the job must fail rather than misattribute evidence. This is a proposed infrastructure fix pending a fresh CI run. Manual dispatch from the Codespace returned HTTP 403; no credential permissions were expanded.
 
 Additional Codespace checkpoint: [graph incidence verification](AX-0002-lean-graph-incidence-2026-12-22.md) (five declarations accepted; no sorryAx reported).
+
+Additional Codespace checkpoint: [vertex coverage verification](AX-0002-lean-vertex-coverage-2026-12-22.md) (seven declarations accepted; no sorryAx reported).

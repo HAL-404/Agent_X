@@ -69,4 +69,8 @@ The researcher compiled all six declarations in [GlobalParity.lean](../../lean/G
 
 ## Graph incidence formal verification — December 22, 2026
 
-All five declarations in [GraphIncidence.lean](../../lean/GraphIncidence.lean) passed in the researcher's Codespace (0.747 seconds). The [verification record](../../verification/AX-0002-lean-graph-incidence-2026-12-22.md) lists the reported axioms. The next [vertex coverage candidate](../../lean/VertexCoverage.lean) removes the residual incidence group under exhaustive coverage and derives an endpoint-key enumeration. It is not yet compiler-verified. Local-to-global dual compatibility remains open within this replication.
+All five declarations in [GraphIncidence.lean](../../lean/GraphIncidence.lean) passed in the researcher's Codespace (0.747 seconds). The [verification record](../../verification/AX-0002-lean-graph-incidence-2026-12-22.md) lists the reported axioms. The next [vertex coverage formalization](../../lean/VertexCoverage.lean) removes the residual incidence group under exhaustive coverage and derives an endpoint-key enumeration. It is now compiler-verified. Local-to-global dual compatibility remains open within this replication.
+
+## Vertex coverage — December 22, 2026
+
+All seven declarations passed Lean 4.34.1 in 0.772 seconds; see [record](../../verification/AX-0002-lean-vertex-coverage-2026-12-22.md). The cumulative count is 19 mathematical theorem declarations (excluding the smoke test). A new [binary span separation candidate](../../lean/BinarySpan.lean) formalizes an abstract annihilator criterion for finite generator lists, with no fixed dimension. It is not yet checked or connected to the compatibility matrix.
