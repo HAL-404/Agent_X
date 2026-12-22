@@ -16,3 +16,9 @@ The Python steps also run locally from the repository root:
 The Lean step does not build the upstream OpenAI library. It deliberately avoids its large dependency and storage footprint until a targeted proof plan is established. Workflow logs report results for the exact repository commit. A passing job is not a certification of an entire mathematical manuscript.
 
 Recorded upstream research clone (researcher Codespace, December 22, 2026): https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2 . The OpenAI clone is separate from the tracked Agent_X files.
+
+The second AX-0002 check runs the full finite flow spaces of four fixed graphs and independently validates output certificates:
+
+    python3 replications/AX-0002/global_solver.py
+
+The check is also included in the bounded research-checks CI job.

@@ -38,3 +38,23 @@ No third-party Python packages are required.
 Independently justify the graph reduction and cited nowhere-zero 8-flow theorem in the required conventions, prove the local-to-global compatibility and duality arguments, verify the multigraph cycle decompositions, and formalize these steps in Lean. The finite enumeration does not alone prove that arbitrary graphs possess a cycle double cover. Source proof acceptability and novelty have not been adjudicated.
 
 Agent_X used AI-assisted source analysis and independent code generation; the finite-domain check and regression tests were executed on December 22, 2026.
+
+## Global compatibility and certificate experiment
+
+A second experiment independently builds the F2 compatibility system, solves it by binary Gaussian elimination, reconstructs the edge-label pairs, extracts ordered cycles, and validates each certificate with a separate checker. On four fixed cubic multigraphs, the test exhausts all nowhere-zero three-bit flow assignments, not merely one per graph. Each is tested under the original and reversed local incidence orders.
+
+| Graph | Flow assignments | Verified certificates |
+|---|---:|---:|
+| Three parallel edges | 42 | 84 |
+| K4 | 210 | 420 |
+| Cube | 5,712 | 11,424 |
+| Petersen graph | 28,560 | 57,120 |
+| Total | 34,524 | 69,048 |
+
+All certificates passed the closed-simple-cycle and double-edge-coverage checks; no inconsistency was found. The Petersen graph is a non-3-edge-colorable cubic example, so the test includes a nontrivial case. The two local orderings are selected checks, not exhaustive enumeration of all orderings. Results are finite and do not prove the full conjecture.
+
+    python3 replications/AX-0002/global_solver.py
+
+The [recorded fixture results](fixture_results.json) contain example flow and cycle certificates (edge IDs are the zero-based positions defined in the script). The [independent argument audit](argument_audit.md) reconstructs the general proof, documents a direct cubic reduction, and identifies the externally cited eight-flow theorem as a dependency. Formal proof verification and independent expert review remain pending.
+
+Updated local regression results: 9/9 passed. The exhaustive fixture run took approximately 26 seconds on the Agent_X development environment; this is not a target runtime guarantee.
