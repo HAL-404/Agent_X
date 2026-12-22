@@ -81,3 +81,4 @@ jobs:
           lake --version
           lean Smoke.lean
           lean LocalParity.lean
+          lean GlobalParity.lean
