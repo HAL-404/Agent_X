@@ -1,0 +1,40 @@
+# AX-0002 — cycle double cover: initial local identity check
+
+**Status: partial evidence.** December 22, 2026.
+
+Source: OpenAI, [A Proof of the Cycle Double Cover Conjecture](../../sources/openai/cdc_proof.pdf), pp. 2–3, Lemma 2.2, equations (3), (7)–(9). Original PDF SHA-256: b4797f5053d9067329b3dcfcbf913f8bb40d13467453b1300f6d78d08460fc13. This is an independent finite computational check of a stated subclaim, not a verification of Theorem 1.1.
+
+## Statement tested
+
+Work in the three-dimensional vector space over F2. Pick nonzero distinct flow values x and y and set z = x + y. For dual vectors a, b, c with c = a + b, assume a(x) = b(y) = c(z) = 0. Then b(x) is the parity of the number of nonzero vectors among a, b, c.
+
+The script encodes vectors and dual coordinates as integers 0 through 7. Addition is XOR; the pairing is the parity of the bitwise intersection. It enumerates all ordered distinct nonzero flow values and all pairs of dual vectors; the third dual vector is uniquely determined. It also checks the local translated triple of two-element sets in equation (3).
+
+## Independent result
+
+| Check | Count |
+|---|---:|
+| Ordered flow pairs | 42 |
+| Translated local triangles | 336 |
+| Candidate dual pairs across flow pairs | 2,688 |
+| Admissible dual configurations | 336 |
+| Admissible with b(x) = 0 | 168 |
+| Admissible with b(x) = 1 | 168 |
+| Mismatches | 0 |
+
+The exhaustive finite-domain check is complete for this encoding. The local Python regression tests also pass.
+
+## Reproduce
+
+From repository root with Python 3.11+:
+
+    python3 replications/AX-0002/verify_local_parity.py
+    python3 -m unittest discover -s tests -v
+
+No third-party Python packages are required.
+
+## Remaining mathematical work
+
+Independently justify the graph reduction and cited nowhere-zero 8-flow theorem in the required conventions, prove the local-to-global compatibility and duality arguments, verify the multigraph cycle decompositions, and formalize these steps in Lean. The finite enumeration does not alone prove that arbitrary graphs possess a cycle double cover. Source proof acceptability and novelty have not been adjudicated.
+
+Agent_X used AI-assisted source analysis and independent code generation; the finite-domain check and regression tests were executed on December 22, 2026.

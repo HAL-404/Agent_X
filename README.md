@@ -24,7 +24,7 @@ The following uploaded OpenAI research documents are registered as replication t
 | ID | Document | Pages | Status |
 | --- | --- | ---: | --- |
 | AX-0001 | First Proof? | 67 | Catalogued |
-| AX-0002 | A Proof of the Cycle Double Cover Conjecture | 3 | Catalogued |
+| AX-0002 | A Proof of the Cycle Double Cover Conjecture | 3 | [Partial evidence — local parity identity](replications/AX-0002/README.md) |
 | AX-0003 | Ten Advances in Mathematics and Theoretical Computer Science | 253 | Catalogued |
 | AX-0004 | On the Birch and Swinnerton-Dyer Conjecture for Elliptic Curves over Q | 896 | Catalogued |
 
@@ -44,6 +44,10 @@ See [sources/README.md](sources/README.md) for source provenance, original links
 - [DeepSeek-Prover-V2](https://github.com/deepseek-ai/DeepSeek-Prover-V2)
 
 New public mathematical results from any AI group are in scope. Source discovery distinguishes original claims, benchmarks, and formalizations of known results. Agent_X also welcomes independently proposed conjectures, open investigations, and rigorous interdisciplinary research.
+
+## Automated verification
+
+See [verification/README.md](verification/README.md) for the initial bounded GitHub Actions workflow, source integrity check, regression tests, and pinned Lean infrastructure smoke test. See [AX-0002](replications/AX-0002/README.md) for our first independent, exhaustive finite-domain check. Neither the smoke test nor the finite enumeration certifies the complete conjecture.
 
 ## Planned repository layout
 
