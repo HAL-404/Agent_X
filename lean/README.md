@@ -49,8 +49,8 @@ The researcher compiled all five declarations in 0.747 seconds on December 22, 2
 
 ## Binary span separation (candidate)
 
-`BinarySpan.lean` defines Boolean-valued vectors, pointwise XOR, additive functionals and finite generated span. It proposes a general separation theorem by induction on the generating family: given a target outside the old span and outside the enlarged span, separators for d and d+g can kill the new generator g, either individually or by addition. This establishes the annihilator criterion for the encoded span if accepted by Lean. It has no bound on the number of generators or coordinate type. The graph compatibility matrix and its annihilators still must be connected to this abstract result.
+`BinarySpan.lean` defines Boolean-valued vectors, pointwise XOR, additive functionals and finite generated span. It establishes a general separation theorem by induction on the generating family: given a target outside the old span and outside the enlarged span, separators for d and d+g can kill the new generator g, either individually or by addition. This establishes the annihilator criterion for the encoded span if accepted by Lean. It has no bound on the number of generators or coordinate type. The graph compatibility matrix and its annihilators still must be connected to this abstract result.
 
     lean BinarySpan.lean
 
-Candidate awaiting compiler verification.
+First compiler attempt: four of five declarations accepted (including the general separation theorem); the criterion failed at an unavailable tactic and reported sorryAx. The corrected criterion uses an explicit case split and awaits rechecking. See the [attempt record](../verification/AX-0002-lean-binary-span-attempt-2026-12-22.md).

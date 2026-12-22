@@ -153,11 +153,12 @@ theorem binarySpanAnnihilatorCriterion {α : Type u} (gs : List (BinaryVector α
   · intro hd f hf
     exact binarySpanSound f gs hf d hd
   · intro h
-    by_contra hn
-    obtain ⟨f, hf, hfd⟩ := binarySpanSeparation gs d hn
-    have hz := h f hf
-    rw [hz] at hfd
-    contradiction
+    by_cases hd : binarySpan gs d
+    · exact hd
+    · exfalso
+      obtain ⟨f, hf, hfd⟩ := binarySpanSeparation gs d hd
+      have hz := h f hf
+      simp [hz] at hfd
 
 #print axioms binaryXorRightFalse
 #print axioms binaryXorInterchange

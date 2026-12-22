@@ -30,3 +30,5 @@ On December 22, 2026, the researcher successfully executed the local parity theo
 Additional Codespace checkpoint: [graph incidence verification](AX-0002-lean-graph-incidence-2026-12-22.md) (five declarations accepted; no sorryAx reported).
 
 Additional Codespace checkpoint: [vertex coverage verification](AX-0002-lean-vertex-coverage-2026-12-22.md) (seven declarations accepted; no sorryAx reported).
+
+Additional Codespace checkpoint: [binary span first attempt](AX-0002-lean-binary-span-attempt-2026-12-22.md) — four declarations accepted, one failed; corrected criterion pending.
