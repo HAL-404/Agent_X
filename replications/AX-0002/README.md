@@ -65,4 +65,8 @@ The precise finite local parity subclaim in [LocalParity.lean](../../lean/LocalP
 
 ## Global parity formal verification — December 22, 2026
 
-The researcher compiled all six declarations in [GlobalParity.lean](../../lean/GlobalParity.lean) in 0.750 seconds, with only standard axioms propext and Quot.sound reported (no sorryAx). The unbounded finite-list cancellation theorem has explicit local-contribution and incidence-permutation hypotheses. See the [verification record](../../verification/AX-0002-lean-global-parity-2026-12-22.md). Graph-specific incidence grouping is now a separate [candidate](../../lean/GraphIncidence.lean); the full manuscript remains partially replicated.
+The researcher compiled all six declarations in [GlobalParity.lean](../../lean/GlobalParity.lean) in 0.750 seconds, with only standard axioms propext and Quot.sound reported (no sorryAx). The unbounded finite-list cancellation theorem has explicit local-contribution and incidence-permutation hypotheses. See the [verification record](../../verification/AX-0002-lean-global-parity-2026-12-22.md). Graph-specific incidence grouping is now [separately verified](../../lean/GraphIncidence.lean); the full manuscript remains partially replicated.
+
+## Graph incidence formal verification — December 22, 2026
+
+All five declarations in [GraphIncidence.lean](../../lean/GraphIncidence.lean) passed in the researcher's Codespace (0.747 seconds). The [verification record](../../verification/AX-0002-lean-graph-incidence-2026-12-22.md) lists the reported axioms. The next [vertex coverage candidate](../../lean/VertexCoverage.lean) removes the residual incidence group under exhaustive coverage and derives an endpoint-key enumeration. It is not yet compiler-verified. Local-to-global dual compatibility remains open within this replication.

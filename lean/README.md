@@ -16,7 +16,7 @@ Record the exact output of `#print axioms`. The researcher's Codespace accepted 
 
 The Python check already passed independently; this is a separate proof-checking experiment.
 
-## Global parity cancellation (candidate)
+## Global parity cancellation (verified)
 
 `GlobalParity.lean` formulates the unbounded list-level cancellation theorem: if vertex incidence rows flatten to a permutation of the edge-indicator list with each entry duplicated, the sum of the per-vertex residues vanishes modulo two. A second theorem transfers this to a supplied list of local contributions, assuming they equal the vertex residues. It deliberately makes the two premises explicit; connecting these premises to graph incidence and the verified local claim is still work in progress.
 
@@ -25,9 +25,9 @@ The Python check already passed independently; this is a separate proof-checking
 
 The researcher successfully compiled all six theorems under Lean 4.34.1 on December 22, 2026. See the [global parity verification record](../verification/AX-0002-lean-global-parity-2026-12-22.md).
 
-## Graph incidence bookkeeping (candidate)
+## Graph incidence bookkeeping (verified)
 
-`GraphIncidence.lean` constructs the two endpoint occurrences for an arbitrary finite edge list, groups incidences by natural-number vertex keys, and retains any remaining entries as a separate group. It proposes a permutation proof showing that the regrouping preserves multiplicities and that dropping vertex tags yields every edge indicator twice. It imports the proven abstract global parity lemma. The remainder group is intentional; a separate proof must show that an exhaustive vertex enumeration leaves it empty and that the local theorem applies to every actual vertex group. This is not a proof of global linear-system solvability.
+`GraphIncidence.lean` constructs the two endpoint occurrences for an arbitrary finite edge list, groups incidences by natural-number vertex keys, and retains any remaining entries as a separate group. It proves a permutation statement showing that the regrouping preserves multiplicities and that dropping vertex tags yields every edge indicator twice. It imports the proven abstract global parity lemma. The remainder group is intentional; a separate proof must show that an exhaustive vertex enumeration leaves it empty and that the local theorem applies to every actual vertex group. This is not a proof of global linear-system solvability.
 
 From the Lean directory:
 
@@ -35,4 +35,14 @@ From the Lean directory:
     lean -o "$builddir/GlobalParity.olean" GlobalParity.lean
     LEAN_PATH="$builddir" lean GraphIncidence.lean
 
-This file is awaiting compiler verification.
+The researcher compiled all five declarations in 0.747 seconds on December 22, 2026; see the [incidence verification record](../verification/AX-0002-lean-graph-incidence-2026-12-22.md).
+
+## Vertex coverage (candidate)
+
+`VertexCoverage.lean` removes the residual row when the supplied vertex keys cover every incidence. It proposes a proof that each actual group contains only one vertex key and that endpoint-derived keys give a complete enumeration (possibly with repeated keys and empty rows). The parity cancellation is then stated without the residual row. The candidate has not yet been compiler-checked; it does not establish cubic local dual assignments.
+
+    builddir="$(mktemp -d)"
+    export LEAN_PATH="$builddir"
+    lean -o "$builddir/GlobalParity.olean" GlobalParity.lean
+    lean -o "$builddir/GraphIncidence.olean" GraphIncidence.lean
+    lean VertexCoverage.lean
