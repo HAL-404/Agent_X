@@ -8,7 +8,7 @@ The [Clay Mathematics Institute](https://www.claymath.org/millennium-problems/) 
 
 | Track | Subject | Initial research direction |
 |---|---|---|
-| MP-01 | Birch and Swinnerton-Dyer conjecture | Review AX-0004, distinguish rank equality from the full conjecture |
+| MP-01 | Birch and Swinnerton-Dyer conjecture | [Flagship AX-0004 research track](../replications/AX-0004/README.md): independent rank-proof audit and general leading-term investigation |
 | MP-02 | Riemann hypothesis | Review and reproduce published proof claims; track official updates |
 | MP-03 | P versus NP | Literature review and formal statement |
 | MP-04 | Hodge conjecture | Literature review and formal statement |
