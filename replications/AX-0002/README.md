@@ -94,3 +94,5 @@ All six declarations passed with only standard axioms and two unused-simp-argume
 Edge-block first attempt: five declarations accepted (44 total); two were not verified due to the failed regrouping induction, and sorryAx was reported for those two. The corrected proof subsequently passed. See [attempt record](../../verification/AX-0002-lean-edge-blocks-attempt-2026-12-23.md).
 
 All seven edge-block declarations passed; see [record](../../verification/AX-0002-lean-edge-blocks-2026-12-23.md). The count is 46. [GraphDualEquations.lean](../../lean/GraphDualEquations.lean) is the next candidate, exposing explicit vertex and edge dual conditions.
+
+Graph dual first attempt: [record](../../verification/AX-0002-lean-graph-dual-attempt-2026-12-23.md). Five individually accepted; four unverified. Corrections are candidates pending Codespace recheck.

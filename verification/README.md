@@ -44,3 +44,5 @@ Additional Codespace checkpoint: [dual coordinate expansion](AX-0002-lean-dual-c
 Additional Codespace checkpoint: [edge-block first attempt](AX-0002-lean-edge-blocks-attempt-2026-12-23.md) — five declarations accepted and two not verified; corrected proof subsequently passed.
 
 Additional Codespace checkpoint: [edge-block verification](AX-0002-lean-edge-blocks-2026-12-23.md) — seven declarations accepted; no sorryAx reported.
+
+Additional Codespace checkpoint: [graph dual first attempt](AX-0002-lean-graph-dual-attempt-2026-12-23.md) — module failed; five declarations individually accepted, four not verified; correction pending recheck.

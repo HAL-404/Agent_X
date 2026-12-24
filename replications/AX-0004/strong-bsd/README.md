@@ -26,6 +26,10 @@ OpenAI's October 7 manuscript [introduction](https://github.com/openai/math/tree
 
 Write C_E=L^(r)(E,1)/r!, T=|E(Q)_tors|, and A=Omega_E Reg_E product(c_l). Assuming finite Sha, define D_E=C_E T^2/(A |Sha|), with nonzero denominator. Strong leading-term BSD is D_E=1. If D_E is a positive rational, equality of all prime valuations v_p(D_E)=0 implies D_E=1 by unique factorization of coprime positive numerator and denominator. The positivity/rationality assertion must be independently justified; it cannot be inferred from weak BSD or from numerical recognition. Even a p-adic main conjecture up to a unit is not by itself a classical real leading coefficient identity.
 
+## SBSD-02 checkpoint
+
+[Initial dependency and scope audit](SBSD-02-DEPENDENCIES.md): conditional free-cohomology obstruction in the one-sided central comparison; identifies rank-specific prerequisites. [Integer-model Lean candidate](../../../lean/StrongBSDLinear.lean) awaits compiler verification.
+
 ## Work sequence
 
 1. SBSD-02: build theorem-level ledger for the October low-corank result, particularly its rationality, odd-primary inequality, quadratic pair and exact center steps. Record every dependency and which hypothesis fails in rank two.

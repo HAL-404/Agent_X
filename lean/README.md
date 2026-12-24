@@ -99,4 +99,8 @@ First compiler attempt: four of five declarations accepted (including the genera
 
 ## Explicit graph dual equations (candidate)
 
-`GraphDualEquations.lean` proposes the three-coordinate dot product representation for edge blocks, isolation of a scalar edge column, and XOR sums for vertex translation and right-hand-side evaluations. The nine candidate theorems await compiler verification. Cubic incidences and the local parity theorem must still be connected to these equations to discharge global annihilator cancellation.
+`GraphDualEquations.lean` proposes the three-coordinate dot product representation for edge blocks, isolation of a scalar edge column, and XOR sums for vertex translation and right-hand-side evaluations. Five declarations were individually accepted and four remain unverified after two lemma failures; [first attempt and proposed fix](../verification/AX-0002-lean-graph-dual-attempt-2026-12-23.md). The corrected candidate awaits verification. Cubic incidences and the local parity theorem must still be connected to these equations to discharge global annihilator cancellation.
+
+## Strong BSD integer models (candidate)
+
+`StrongBSDLinear.lean` checks elementary integer analogues of a one-row kernel and a degenerate symmetric two-by-two height matrix, not an arithmetic theorem about BSD. Run `lean StrongBSDLinear.lean` independently; no Mathlib installation required.

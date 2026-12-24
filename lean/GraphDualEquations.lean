@@ -59,12 +59,18 @@ theorem edgeSumSingle {α : Type u} [DecidableEq α] (e : α) (b : Bool)
           subst k
           exact hj hk
         simp [hne]
-      simp [edgeSum, hz, binaryXor]
+      change binaryXor (edgeSum (fun j => if j = e then b else false) js)
+        (if e = e then b else false) = b
+      rw [hz, if_pos rfl]
+      cases b <;> rfl
     · have hne : j ≠ e := by
         intro h
         subst j
         exact hj he
-      simp [edgeSum, hne, ih ht he, binaryXorRightFalse]
+      change binaryXor (edgeSum (fun j => if j = e then b else false) js)
+        (if j = e then b else false) = b
+      rw [ih ht he, if_neg hne]
+      cases b <;> rfl
 
 theorem scalarBlock {m : Nat} (f : BinaryFunctional (CompatibilityRow m))
     (edges : Fin m → CompatibilityEdge) (e j : Fin m) :
@@ -96,8 +102,9 @@ theorem translationBlock {m : Nat} (f : BinaryFunctional (CompatibilityRow m))
   have hk : k = 0 ∨ k = 1 ∨ k = 2 := by
     have h : ∀ i : Fin 3, i = 0 ∨ i = 1 ∨ i = 2 := by decide
     exact h k
-  rcases hk with hk | hk | hk <;> subst k <;>
-    simp [dotThree, translationColumn, isIncidentParity, binaryXor, binaryXorRightFalse]
+  by_cases hu : (edges e).u = v <;> by_cases hv : (edges e).v = v <;>
+    rcases hk with hk | hk | hk <;> subst k <;>
+    simp [dotThree, translationColumn, isIncidentParity, hu, hv, binaryXor]
 
 theorem translationColumnEval {m : Nat} (f : BinaryFunctional (CompatibilityRow m))
     (edges : Fin m → CompatibilityEdge) (v : Nat) (k : Fin 3) :
