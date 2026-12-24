@@ -86,3 +86,7 @@ All five declarations passed twice (1.458 s and 0.576 s); see [verification reco
 ## Compatibility matrix — December 23, 2026
 
 All four graph-matrix declarations passed, bringing the count to 33; see [verification record](../../verification/AX-0002-lean-compatibility-matrix-2026-12-23.md). The [dual coordinate expansion candidate](../../lean/DualCoordinates.lean) is the next step toward expressing graph annihilators as edge dual vectors. The graph-specific cancellation premise is not yet formally discharged.
+
+## Dual-coordinate expansion — December 23, 2026
+
+All six declarations passed with only standard axioms and two unused-simp-argument warnings; see [verification record](../../verification/AX-0002-lean-dual-coordinates-2026-12-23.md). The cumulative count is 39. The [edge-block candidate](../../lean/EdgeBlocks.lean) addresses the uniqueness premise and regroups the expansion by edge. It awaits compilation.

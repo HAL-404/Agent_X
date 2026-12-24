@@ -74,9 +74,9 @@ First compiler attempt: four of five declarations accepted (including the genera
     lean -o "$builddir/BinarySystem.olean" BinarySystem.lean
     lean CompatibilityMatrix.lean
 
-## Dual functional coordinate expansion (candidate)
+## Dual functional coordinate expansion (verified)
 
-`DualCoordinates.lean` proposes an additive functional expansion as an XOR of selected unit-coordinate evaluations, using a supplied exhaustive duplicate-free coordinate enumeration. It constructs and proves coverage of the concrete edge-coordinate list; absence of duplicates remains an explicit premise for the specialization. It awaits compilation. Next obligations include identifying vertex and edge annihilator conditions as local three-bit dual equations and proving right-hand-side cancellation.
+`DualCoordinates.lean` proves an additive functional expansion as an XOR of selected unit-coordinate evaluations, using a supplied exhaustive duplicate-free coordinate enumeration. It constructs and proves coverage of the concrete edge-coordinate list; absence of duplicates remains an explicit premise for the specialization. All six declarations passed; see the [record](../verification/AX-0002-lean-dual-coordinates-2026-12-23.md). Next obligations include identifying vertex and edge annihilator conditions as local three-bit dual equations and proving right-hand-side cancellation.
 
     builddir="$(mktemp -d)"
     export LEAN_PATH="$builddir"
@@ -84,3 +84,15 @@ First compiler attempt: four of five declarations accepted (including the genera
     lean -o "$builddir/BinarySystem.olean" BinarySystem.lean
     lean -o "$builddir/CompatibilityMatrix.olean" CompatibilityMatrix.lean
     lean DualCoordinates.lean
+
+## Edge-coordinate blocks (candidate)
+
+`EdgeBlocks.lean` proposes uniqueness of the concrete edge-coordinate list and an unconditional expansion of a functional evaluation as the XOR of three-coordinate blocks, one per edge. It awaits compilation. The graph-specific identification of annihilator conditions and the right-hand-side cancellation are still pending.
+
+    builddir="$(mktemp -d)"
+    export LEAN_PATH="$builddir"
+    lean -o "$builddir/BinarySpan.olean" BinarySpan.lean
+    lean -o "$builddir/BinarySystem.olean" BinarySystem.lean
+    lean -o "$builddir/CompatibilityMatrix.olean" CompatibilityMatrix.lean
+    lean -o "$builddir/DualCoordinates.olean" DualCoordinates.lean
+    lean EdgeBlocks.lean

@@ -43,12 +43,12 @@ theorem weightedUnitEval {α : Type u} [DecidableEq α] (f : BinaryFunctional α
     have he : weightedUnit x i = binaryZero := by
       funext j
       simp [weightedUnit, binaryZero, h]
-    simp [he, h, f.zero]
+    simp [he, f.zero]
   | true =>
     have he : weightedUnit x i = binaryUnit i := by
       funext j
       by_cases hj : j = i <;> simp [weightedUnit, binaryUnit, h, hj]
-    simp [he, h]
+    simp [he]
 
 theorem restrictedFunctionalExpansion {α : Type u} [DecidableEq α]
     (f : BinaryFunctional α) (x : BinaryVector α) :

@@ -38,3 +38,5 @@ Additional Codespace checkpoint: [binary span verification](AX-0002-lean-binary-
 Additional Codespace checkpoint: [binary-system verification](AX-0002-lean-binary-system-2026-12-23.md) — five declarations accepted twice; no sorryAx reported.
 
 Additional Codespace checkpoint: [compatibility matrix verification](AX-0002-lean-compatibility-matrix-2026-12-23.md) — four declarations accepted; no sorryAx reported.
+
+Additional Codespace checkpoint: [dual coordinate expansion](AX-0002-lean-dual-coordinates-2026-12-23.md) — six declarations accepted; two linter warnings; no sorryAx reported.
