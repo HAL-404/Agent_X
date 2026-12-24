@@ -2,6 +2,10 @@
 
 **Status: under review; no Agent_X proof or full independent replay yet.** Priority established December 23, 2026. This is an open human–AI collaboration, independent of the groups whose work we examine.
 
+## Primary original research objective: strong BSD
+
+See the [higher-rank research note and plan](strong-bsd/README.md) and [pinned public source register](strong-bsd/SOURCES.md). The first research question isolates the rank-one localization obstruction in the October low-corank proof and investigates higher-rank determinant and derived-height methods. No proof or novelty claim is made.
+
 ## Scope and provenance
 
 - Primary manuscript: OpenAI, December 19, 2026, 896 pages; [source inventory and archived PDF](../../sources/README.md).

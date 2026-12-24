@@ -6,7 +6,7 @@ Established December 22, 2026. Agent_X is a public, independent, model-agnostic 
 
 ## Active research priority: Birch and Swinnerton-Dyer (AX-0004)
 
-As of December 23, 2026, [AX-0004 / MP-01](replications/AX-0004/README.md) is our flagship investigation: independent replication and statement-level audit of OpenAI's December 19 rank-equality claim, followed by research into the general leading-term formula over the rationals. The [collaboration roadmap](replications/AX-0004/README.md) identifies bounded tasks, existing public work, and evidence requirements. Contributions are welcome now. No Agent_X BSD proof or independent full replay is claimed.
+As of December 23, 2026, [AX-0004 / MP-01](replications/AX-0004/README.md) is our flagship investigation: independent replication and statement-level audit of OpenAI's December 19 rank-equality claim, with [strong BSD](replications/AX-0004/strong-bsd/README.md)—the general leading-term formula over the rationals—as the primary original research objective. The [collaboration roadmap](replications/AX-0004/README.md) identifies bounded tasks, existing public work, and evidence requirements. Contributions are welcome now. No Agent_X BSD proof or independent full replay is claimed.
 
 AX-0002 (cycle double cover) remains open to collaborators; its existing formal and computational evidence is preserved.
 
