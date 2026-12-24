@@ -77,4 +77,8 @@ All seven declarations passed Lean 4.34.1 in 0.772 seconds; see [record](../../v
 
 ## Binary span — December 22, 2026
 
-All five declarations passed in 0.817 seconds; see the [successful record](../../verification/AX-0002-lean-binary-span-2026-12-22.md). The 24 verified mathematical declarations include the abstract annihilator criterion. The new [explicit coefficient witness candidate](../../lean/BinarySystem.lean) aims to turn span membership into a finite binary linear-system solution. It awaits compilation.
+All five declarations passed in 0.817 seconds; see the [successful record](../../verification/AX-0002-lean-binary-span-2026-12-22.md). The 24 verified mathematical declarations include the abstract annihilator criterion. The new [explicit coefficient witness candidate](../../lean/BinarySystem.lean) aims to turn span membership into a finite binary linear-system solution. It subsequently passed twice.
+
+## Binary system — December 23, 2026
+
+All five declarations passed twice (1.458 s and 0.576 s); see [verification record](../../verification/AX-0002-lean-binary-system-2026-12-23.md). 29 mathematical declarations have now been accepted. The [graph compatibility matrix candidate](../../lean/CompatibilityMatrix.lean) instantiates the abstract system with three vertex translation columns per listed vertex and a scalar column per edge. It awaits Lean verification; the actual vanishing of the right-hand side under every annihilator is not yet proved.

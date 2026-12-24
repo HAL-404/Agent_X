@@ -34,3 +34,5 @@ Additional Codespace checkpoint: [vertex coverage verification](AX-0002-lean-ver
 Additional Codespace checkpoint: [binary span first attempt](AX-0002-lean-binary-span-attempt-2026-12-22.md) — four declarations accepted, one failed; corrected criterion subsequently passed.
 
 Additional Codespace checkpoint: [binary span verification](AX-0002-lean-binary-span-2026-12-22.md) — five declarations accepted; no sorryAx reported.
+
+Additional Codespace checkpoint: [binary-system verification](AX-0002-lean-binary-system-2026-12-23.md) — five declarations accepted twice; no sorryAx reported.

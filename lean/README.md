@@ -55,11 +55,21 @@ The researcher compiled all five declarations in 0.747 seconds on December 22, 2
 
 First compiler attempt: four of five declarations accepted (including the general separation theorem); the criterion failed at an unavailable tactic and reported sorryAx. The corrected criterion uses an explicit case split and all five declarations subsequently passed in 0.817 seconds; see the [successful record](../verification/AX-0002-lean-binary-span-2026-12-22.md). See the [attempt record](../verification/AX-0002-lean-binary-span-attempt-2026-12-22.md).
 
-## Explicit binary-system witnesses (candidate)
+## Explicit binary-system witnesses (verified)
 
-`BinarySystem.lean` defines a pointwise XOR sum of selected columns with one Boolean coefficient per column. It proposes an equivalence between recursive span membership and the existence of an exact-length coefficient list, followed by the corresponding annihilator criterion for all coordinate equations. It is a candidate awaiting compiler verification; graph-specific matrix construction and annihilator identification remain separate.
+`BinarySystem.lean` defines a pointwise XOR sum of selected columns with one Boolean coefficient per column. It proves an equivalence between recursive span membership and the existence of an exact-length coefficient list, followed by the corresponding annihilator criterion for all coordinate equations. All five declarations passed twice, with no sorryAx reported. See the [verification record](../verification/AX-0002-lean-binary-system-2026-12-23.md). Graph-specific annihilator identification remains separate.
 
     builddir="$(mktemp -d)"
     export LEAN_PATH="$builddir"
     lean -o "$builddir/BinarySpan.olean" BinarySpan.lean
     lean BinarySystem.lean
+
+## Graph compatibility matrix (candidate)
+
+`CompatibilityMatrix.lean` defines each row as an edge ID and one of three coordinates, constructs three translation columns for each supplied vertex and one scalar column for each edge, and sets the right-hand side to the XOR of the endpoint offsets. Its four proposed theorems specialize the verified binary-system criterion to those columns, distinguishing vertex and edge annihilation. The list of vertices is supplied (eventually prove coverage and distinctness); offsets and flows are supplied (eventually prove cubic local constraints). This is not yet an existence theorem for compatible edge labels. Candidate awaiting compiler verification.
+
+    builddir="$(mktemp -d)"
+    export LEAN_PATH="$builddir"
+    lean -o "$builddir/BinarySpan.olean" BinarySpan.lean
+    lean -o "$builddir/BinarySystem.olean" BinarySystem.lean
+    lean CompatibilityMatrix.lean

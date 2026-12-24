@@ -87,4 +87,5 @@ jobs:
           lean -o "$RUNNER_TEMP/agentx-lean/GraphIncidence.olean" GraphIncidence.lean
           lean VertexCoverage.lean
           lean -o "$RUNNER_TEMP/agentx-lean/BinarySpan.olean" BinarySpan.lean
-          lean BinarySystem.lean
+          lean -o "$RUNNER_TEMP/agentx-lean/BinarySystem.olean" BinarySystem.lean
+          lean CompatibilityMatrix.lean
