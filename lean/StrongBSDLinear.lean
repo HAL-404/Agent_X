@@ -10,8 +10,7 @@ theorem oneRowKernel (a b : Int) :
   by_cases h : b = 0
   · exact ⟨0, 1, Or.inr (by decide), by simp [h]⟩
   · refine ⟨b, -a, Or.inl h, ?_⟩
-    rw [Int.mul_neg, Int.mul_comm a b]
-    simp
+    rw [Int.mul_neg, Int.mul_comm a b] <;> omega
 
 def detTwo (a b c d : Int) : Int := a * d - b * c
 

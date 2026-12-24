@@ -103,4 +103,4 @@ First compiler attempt: four of five declarations accepted (including the genera
 
 ## Strong BSD integer models (candidate)
 
-`StrongBSDLinear.lean` checks elementary integer analogues of a one-row kernel and a degenerate symmetric two-by-two height matrix, not an arithmetic theorem about BSD. Run `lean StrongBSDLinear.lean` independently; no Mathlib installation required.
+`StrongBSDLinear.lean` checks elementary integer analogues of a one-row kernel and a degenerate symmetric two-by-two height matrix, not an arithmetic theorem about BSD. First attempt: `nonzeroDiagonalDegenerate` passed with no axioms; `oneRowKernel` failed at simplification. [Attempt record](../verification/AX-0004-lean-linear-attempt-2026-12-23.md). The correction awaits verification. Run `lean StrongBSDLinear.lean` independently; no Mathlib installation required.

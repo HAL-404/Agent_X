@@ -28,7 +28,7 @@ Write C_E=L^(r)(E,1)/r!, T=|E(Q)_tors|, and A=Omega_E Reg_E product(c_l). Assumi
 
 ## SBSD-02 checkpoint
 
-[Initial dependency and scope audit](SBSD-02-DEPENDENCIES.md): conditional free-cohomology obstruction in the one-sided central comparison; identifies rank-specific prerequisites. [Integer-model Lean candidate](../../../lean/StrongBSDLinear.lean) awaits compiler verification.
+[Initial dependency and scope audit](SBSD-02-DEPENDENCIES.md): conditional free-cohomology obstruction in the one-sided central comparison; identifies rank-specific prerequisites. [Integer-model Lean candidate](../../../lean/StrongBSDLinear.lean) has one accepted declaration and one failed declaration; [attempt record](../../../verification/AX-0004-lean-linear-attempt-2026-12-23.md). The correction awaits compiler verification.
 
 ## Work sequence
 
