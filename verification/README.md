@@ -52,3 +52,5 @@ Strong BSD integer models: [first Codespace attempt](AX-0004-lean-linear-attempt
 Strong BSD integer models: [successful Codespace check](AX-0004-lean-linear-2026-12-23.md) — both declarations accepted with no sorryAx reported. Rank-two determinant candidates await verification.
 
 Strong BSD rank-two determinant models: [first attempt](AX-0004-lean-determinant-attempt-2026-12-23.md) — five declarations accepted individually, one failed; correction pending recheck.
+
+Strong BSD rank-two determinant models: [successful Codespace verification and end-of-day checkpoint](AX-0004-lean-determinant-2026-12-23.md) — all six declarations accepted twice, plus the two prior integer lemmas. No sorryAx reported.
