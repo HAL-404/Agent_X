@@ -87,7 +87,7 @@ First compiler attempt: four of five declarations accepted (including the genera
 
 ## Edge-coordinate blocks (candidate)
 
-`EdgeBlocks.lean` proposes uniqueness of the concrete edge-coordinate list and an unconditional expansion of a functional evaluation as the XOR of three-coordinate blocks, one per edge. It awaits compilation. The graph-specific identification of annihilator conditions and the right-hand-side cancellation are still pending.
+`EdgeBlocks.lean` establishes uniqueness of the concrete row enumeration and unconditional coordinate expansion. Five of seven declarations passed; edge-block regrouping failed because simplification unfolded the tail flatMap before the induction hypothesis could apply. The corrected proof preserves the statement and awaits recompilation; see [attempt record](../verification/AX-0002-lean-edge-blocks-attempt-2026-12-23.md). The graph-specific identification of annihilator conditions and the right-hand-side cancellation are still pending.
 
     builddir="$(mktemp -d)"
     export LEAN_PATH="$builddir"

@@ -90,3 +90,5 @@ All four graph-matrix declarations passed, bringing the count to 33; see [verifi
 ## Dual-coordinate expansion — December 23, 2026
 
 All six declarations passed with only standard axioms and two unused-simp-argument warnings; see [verification record](../../verification/AX-0002-lean-dual-coordinates-2026-12-23.md). The cumulative count is 39. The [edge-block candidate](../../lean/EdgeBlocks.lean) addresses the uniqueness premise and regroups the expansion by edge. It awaits compilation.
+
+Edge-block first attempt: five declarations accepted (44 total); two were not verified due to the failed regrouping induction, and sorryAx was reported for those two. The proof is corrected but awaits rechecking. See [attempt record](../../verification/AX-0002-lean-edge-blocks-attempt-2026-12-23.md).

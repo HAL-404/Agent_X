@@ -80,7 +80,10 @@ theorem dualSumBlocks {m : Nat} (f : BinaryFunctional (CompatibilityRow m))
   induction es with
   | nil => rfl
   | cons e es ih =>
-    simp [List.flatMap, dualSumAppend, edgeBlockSum, edgeBlock, ih]
+    change dualSum f x (((List.finRange 3).map (fun k => (e, k))) ++
+      es.flatMap (fun e => (List.finRange 3).map (fun k => (e, k)))) =
+      binaryXor (edgeBlockSum f x es) (edgeBlock f x e)
+    rw [dualSumAppend, ih] <;> rfl
 
 theorem compatibilityEdgeExpansion {m : Nat} (f : BinaryFunctional (CompatibilityRow m))
     (x : BinaryVector (CompatibilityRow m)) :
