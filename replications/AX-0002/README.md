@@ -81,4 +81,8 @@ All five declarations passed in 0.817 seconds; see the [successful record](../..
 
 ## Binary system — December 23, 2026
 
-All five declarations passed twice (1.458 s and 0.576 s); see [verification record](../../verification/AX-0002-lean-binary-system-2026-12-23.md). 29 mathematical declarations have now been accepted. The [graph compatibility matrix candidate](../../lean/CompatibilityMatrix.lean) instantiates the abstract system with three vertex translation columns per listed vertex and a scalar column per edge. It awaits Lean verification; the actual vanishing of the right-hand side under every annihilator is not yet proved.
+All five declarations passed twice (1.458 s and 0.576 s); see [verification record](../../verification/AX-0002-lean-binary-system-2026-12-23.md). 29 mathematical declarations have now been accepted. The [graph compatibility matrix candidate](../../lean/CompatibilityMatrix.lean) instantiates the abstract system with three vertex translation columns per listed vertex and a scalar column per edge. It passed Lean verification; the actual vanishing of the right-hand side under every annihilator is not yet proved.
+
+## Compatibility matrix — December 23, 2026
+
+All four graph-matrix declarations passed, bringing the count to 33; see [verification record](../../verification/AX-0002-lean-compatibility-matrix-2026-12-23.md). The [dual coordinate expansion candidate](../../lean/DualCoordinates.lean) is the next step toward expressing graph annihilators as edge dual vectors. The graph-specific cancellation premise is not yet formally discharged.

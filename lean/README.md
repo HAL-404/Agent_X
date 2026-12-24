@@ -64,12 +64,23 @@ First compiler attempt: four of five declarations accepted (including the genera
     lean -o "$builddir/BinarySpan.olean" BinarySpan.lean
     lean BinarySystem.lean
 
-## Graph compatibility matrix (candidate)
+## Graph compatibility matrix (verified)
 
-`CompatibilityMatrix.lean` defines each row as an edge ID and one of three coordinates, constructs three translation columns for each supplied vertex and one scalar column for each edge, and sets the right-hand side to the XOR of the endpoint offsets. Its four proposed theorems specialize the verified binary-system criterion to those columns, distinguishing vertex and edge annihilation. The list of vertices is supplied (eventually prove coverage and distinctness); offsets and flows are supplied (eventually prove cubic local constraints). This is not yet an existence theorem for compatible edge labels. Candidate awaiting compiler verification.
+`CompatibilityMatrix.lean` defines each row as an edge ID and one of three coordinates, constructs three translation columns for each supplied vertex and one scalar column for each edge, and sets the right-hand side to the XOR of the endpoint offsets. Its four theorems specialize the verified binary-system criterion to those columns, distinguishing vertex and edge annihilation. The list of vertices is supplied (eventually prove coverage and distinctness); offsets and flows are supplied (eventually prove cubic local constraints). This is not yet an existence theorem for compatible edge labels. All four passed in the researcher's Codespace; see the [record](../verification/AX-0002-lean-compatibility-matrix-2026-12-23.md).
 
     builddir="$(mktemp -d)"
     export LEAN_PATH="$builddir"
     lean -o "$builddir/BinarySpan.olean" BinarySpan.lean
     lean -o "$builddir/BinarySystem.olean" BinarySystem.lean
     lean CompatibilityMatrix.lean
+
+## Dual functional coordinate expansion (candidate)
+
+`DualCoordinates.lean` proposes an additive functional expansion as an XOR of selected unit-coordinate evaluations, using a supplied exhaustive duplicate-free coordinate enumeration. It constructs and proves coverage of the concrete edge-coordinate list; absence of duplicates remains an explicit premise for the specialization. It awaits compilation. Next obligations include identifying vertex and edge annihilator conditions as local three-bit dual equations and proving right-hand-side cancellation.
+
+    builddir="$(mktemp -d)"
+    export LEAN_PATH="$builddir"
+    lean -o "$builddir/BinarySpan.olean" BinarySpan.lean
+    lean -o "$builddir/BinarySystem.olean" BinarySystem.lean
+    lean -o "$builddir/CompatibilityMatrix.olean" CompatibilityMatrix.lean
+    lean DualCoordinates.lean
