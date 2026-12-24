@@ -2,7 +2,7 @@ import Lean
 
 /- SBSD-02: elementary integer models of two higher-rank obstructions.
    These are not claims about elliptic curves, p-adic Selmer groups, or BSD.
-   Candidate declarations pending Lean 4.34.1 check. -/
+   Both declarations checked in the researcher's Lean 4.34.1 Codespace. -/
 namespace AgentX.StrongBSD
 
 theorem oneRowKernel (a b : Int) :

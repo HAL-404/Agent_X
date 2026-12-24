@@ -79,6 +79,10 @@ jobs:
         run: |
           lean --version
           lake --version
+          mkdir -p "$RUNNER_TEMP/agentx-lean"
+          export LEAN_PATH="$RUNNER_TEMP/agentx-lean"
+          lean -o "$LEAN_PATH/StrongBSDLinear.olean" StrongBSDLinear.lean
+          lean StrongBSDDeterminant.lean
           lean Smoke.lean
           lean LocalParity.lean
           mkdir -p "$RUNNER_TEMP/agentx-lean"

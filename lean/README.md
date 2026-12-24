@@ -101,6 +101,10 @@ First compiler attempt: four of five declarations accepted (including the genera
 
 `GraphDualEquations.lean` proposes the three-coordinate dot product representation for edge blocks, isolation of a scalar edge column, and XOR sums for vertex translation and right-hand-side evaluations. Five declarations were individually accepted and four remain unverified after two lemma failures; [first attempt and proposed fix](../verification/AX-0002-lean-graph-dual-attempt-2026-12-23.md). The corrected candidate awaits verification. Cubic incidences and the local parity theorem must still be connected to these equations to discharge global annihilator cancellation.
 
-## Strong BSD integer models (candidate)
+## Strong BSD integer models (verified)
 
-`StrongBSDLinear.lean` checks elementary integer analogues of a one-row kernel and a degenerate symmetric two-by-two height matrix, not an arithmetic theorem about BSD. First attempt: `nonzeroDiagonalDegenerate` passed with no axioms; `oneRowKernel` failed at simplification. [Attempt record](../verification/AX-0004-lean-linear-attempt-2026-12-23.md). The correction awaits verification. Run `lean StrongBSDLinear.lean` independently; no Mathlib installation required.
+`StrongBSDLinear.lean` checks elementary integer analogues of a one-row kernel and a degenerate symmetric two-by-two height matrix, not an arithmetic theorem about BSD. First attempt: `nonzeroDiagonalDegenerate` passed with no axioms; `oneRowKernel` failed at simplification. [Attempt record](../verification/AX-0004-lean-linear-attempt-2026-12-23.md). The correction passed; see [verification record](../verification/AX-0004-lean-linear-2026-12-23.md). Run `lean StrongBSDLinear.lean` independently; no Mathlib installation required.
+
+## Strong BSD determinant models (candidate)
+
+`StrongBSDDeterminant.lean` proposes rank-two determinant multiplication, lattice change, unimodular invariance and trivial kernel for nonzero determinant. These are integer-model claims, not BSD itself. Build `StrongBSDLinear.lean` to a temporary `.olean` first, then check `StrongBSDDeterminant.lean` with that directory as `LEAN_PATH`.
