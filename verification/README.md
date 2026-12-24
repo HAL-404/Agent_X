@@ -50,3 +50,5 @@ Additional Codespace checkpoint: [graph dual first attempt](AX-0002-lean-graph-d
 Strong BSD integer models: [first Codespace attempt](AX-0004-lean-linear-attempt-2026-12-23.md) — one declaration accepted without axioms, one failed at simplification; correction pending recheck.
 
 Strong BSD integer models: [successful Codespace check](AX-0004-lean-linear-2026-12-23.md) — both declarations accepted with no sorryAx reported. Rank-two determinant candidates await verification.
+
+Strong BSD rank-two determinant models: [first attempt](AX-0004-lean-determinant-attempt-2026-12-23.md) — five declarations accepted individually, one failed; correction pending recheck.

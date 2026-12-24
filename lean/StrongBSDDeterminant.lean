@@ -46,13 +46,15 @@ theorem twoRowKernelTrivial (a b c d x y : Int)
   have hx : detTwo a b c d * x = 0 := by
     calc
       detTwo a b c d * x = d * (a * x + b * y) - b * (c * x + d * y) := by
-        simp only [detTwo, Int.mul_add, Int.sub_mul, Int.mul_assoc,
+        rw [detTwo, Int.sub_mul]
+        simp only [Int.mul_add, Int.mul_sub, Int.mul_assoc,
           Int.mul_left_comm, Int.mul_comm] <;> omega
       _ = 0 := by simp [h1, h2]
   have hy : detTwo a b c d * y = 0 := by
     calc
       detTwo a b c d * y = a * (c * x + d * y) - c * (a * x + b * y) := by
-        simp only [detTwo, Int.mul_add, Int.sub_mul, Int.mul_assoc,
+        rw [detTwo, Int.sub_mul]
+        simp only [Int.mul_add, Int.mul_sub, Int.mul_assoc,
           Int.mul_left_comm, Int.mul_comm] <;> omega
       _ = 0 := by simp [h1, h2]
   exact ⟨(Int.mul_eq_zero.mp hx).resolve_left hdet,

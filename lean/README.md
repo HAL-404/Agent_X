@@ -107,4 +107,4 @@ First compiler attempt: four of five declarations accepted (including the genera
 
 ## Strong BSD determinant models (candidate)
 
-`StrongBSDDeterminant.lean` proposes rank-two determinant multiplication, lattice change, unimodular invariance and trivial kernel for nonzero determinant. These are integer-model claims, not BSD itself. Build `StrongBSDLinear.lean` to a temporary `.olean` first, then check `StrongBSDDeterminant.lean` with that directory as `LEAN_PATH`.
+`StrongBSDDeterminant.lean` proposes rank-two determinant multiplication, lattice change, unimodular invariance and trivial kernel for nonzero determinant. Five of six declarations individually passed; the kernel proof failed on unexpanded subtraction and has a proposed repair. See [first attempt](../verification/AX-0004-lean-determinant-attempt-2026-12-23.md). These are integer-model claims, not BSD itself. Build `StrongBSDLinear.lean` to a temporary `.olean` first, then check `StrongBSDDeterminant.lean` with that directory as `LEAN_PATH`.

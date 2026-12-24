@@ -30,9 +30,13 @@ Write C_E=L^(r)(E,1)/r!, T=|E(Q)_tors|, and A=Omega_E Reg_E product(c_l). Assumi
 
 [Initial dependency and scope audit](SBSD-02-DEPENDENCIES.md): conditional free-cohomology obstruction in the one-sided central comparison; identifies rank-specific prerequisites. [Integer-model Lean candidate](../../../lean/StrongBSDLinear.lean) has one accepted declaration and one failed declaration; [attempt record](../../../verification/AX-0004-lean-linear-attempt-2026-12-23.md). Both declarations subsequently passed; see [verification record](../../../verification/AX-0004-lean-linear-2026-12-23.md).
 
+## SBSD-03 checkpoint
+
+[Higher-rank Bockstein and Kato bridge](SBSD-03-BOCKSTEIN.md): published Theorem 7.6 identifies explicit conditional p-primary BSD inputs. The earlier free-cohomology obstruction is consistent with established literature, not a novelty claim.
+
 ## SBSD-04 checkpoint
 
-[Rank-two determinant and lattice calibration](SBSD-04-DETERMINANTS.md): integer-model candidate awaiting verification. Algebraic identities alone do not establish an arithmetic regulator comparison.
+[Rank-two determinant and lattice calibration](SBSD-04-DETERMINANTS.md): five integer-model declarations accepted individually; the kernel proof failed and its correction awaits verification. Algebraic identities alone do not establish an arithmetic regulator comparison.
 
 ## Work sequence
 
