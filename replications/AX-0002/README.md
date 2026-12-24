@@ -91,4 +91,6 @@ All four graph-matrix declarations passed, bringing the count to 33; see [verifi
 
 All six declarations passed with only standard axioms and two unused-simp-argument warnings; see [verification record](../../verification/AX-0002-lean-dual-coordinates-2026-12-23.md). The cumulative count is 39. The [edge-block candidate](../../lean/EdgeBlocks.lean) addresses the uniqueness premise and regroups the expansion by edge. It awaits compilation.
 
-Edge-block first attempt: five declarations accepted (44 total); two were not verified due to the failed regrouping induction, and sorryAx was reported for those two. The proof is corrected but awaits rechecking. See [attempt record](../../verification/AX-0002-lean-edge-blocks-attempt-2026-12-23.md).
+Edge-block first attempt: five declarations accepted (44 total); two were not verified due to the failed regrouping induction, and sorryAx was reported for those two. The corrected proof subsequently passed. See [attempt record](../../verification/AX-0002-lean-edge-blocks-attempt-2026-12-23.md).
+
+All seven edge-block declarations passed; see [record](../../verification/AX-0002-lean-edge-blocks-2026-12-23.md). The count is 46. [GraphDualEquations.lean](../../lean/GraphDualEquations.lean) is the next candidate, exposing explicit vertex and edge dual conditions.

@@ -90,4 +90,5 @@ jobs:
           lean -o "$RUNNER_TEMP/agentx-lean/BinarySystem.olean" BinarySystem.lean
           lean -o "$RUNNER_TEMP/agentx-lean/CompatibilityMatrix.olean" CompatibilityMatrix.lean
           lean -o "$RUNNER_TEMP/agentx-lean/DualCoordinates.olean" DualCoordinates.lean
-          lean EdgeBlocks.lean
+          lean -o "$RUNNER_TEMP/agentx-lean/EdgeBlocks.olean" EdgeBlocks.lean
+          lean GraphDualEquations.lean

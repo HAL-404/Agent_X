@@ -85,9 +85,9 @@ First compiler attempt: four of five declarations accepted (including the genera
     lean -o "$builddir/CompatibilityMatrix.olean" CompatibilityMatrix.lean
     lean DualCoordinates.lean
 
-## Edge-coordinate blocks (candidate)
+## Edge-coordinate blocks (verified)
 
-`EdgeBlocks.lean` establishes uniqueness of the concrete row enumeration and unconditional coordinate expansion. Five of seven declarations passed; edge-block regrouping failed because simplification unfolded the tail flatMap before the induction hypothesis could apply. The corrected proof preserves the statement and awaits recompilation; see [attempt record](../verification/AX-0002-lean-edge-blocks-attempt-2026-12-23.md). The graph-specific identification of annihilator conditions and the right-hand-side cancellation are still pending.
+`EdgeBlocks.lean` establishes uniqueness of the concrete row enumeration and unconditional coordinate expansion. Five of seven declarations passed; edge-block regrouping failed because simplification unfolded the tail flatMap before the induction hypothesis could apply. The corrected proof preserves the statement and all seven declarations subsequently passed; see [attempt record](../verification/AX-0002-lean-edge-blocks-attempt-2026-12-23.md). The graph-specific identification of annihilator conditions and the right-hand-side cancellation are still pending.
 
     builddir="$(mktemp -d)"
     export LEAN_PATH="$builddir"
@@ -96,3 +96,7 @@ First compiler attempt: four of five declarations accepted (including the genera
     lean -o "$builddir/CompatibilityMatrix.olean" CompatibilityMatrix.lean
     lean -o "$builddir/DualCoordinates.olean" DualCoordinates.lean
     lean EdgeBlocks.lean
+
+## Explicit graph dual equations (candidate)
+
+`GraphDualEquations.lean` proposes the three-coordinate dot product representation for edge blocks, isolation of a scalar edge column, and XOR sums for vertex translation and right-hand-side evaluations. The nine candidate theorems await compiler verification. Cubic incidences and the local parity theorem must still be connected to these equations to discharge global annihilator cancellation.
